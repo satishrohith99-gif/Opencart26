@@ -1,0 +1,42 @@
+2026-02-03 00:59:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\satis\eclipse-workspace\Opencart26\groupstest.xml
+
+2026-02-03 00:59:35 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-02-03 00:59:35 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-02-03 00:59:35 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-02-03 00:59:35 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2026-02-03 00:59:35 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2026-02-03 00:59:36 INFO  TC_002_LoginTest:46 - **** Finished TC_002_LoginTest  ****
+2026-02-03 00:59:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\satis\eclipse-workspace\Opencart26\master.xml
+
+2026-02-03 01:01:02 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\satis\eclipse-workspace\Opencart26\master.xml
+
+2026-02-03 01:01:44 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\satis\eclipse-workspace\Opencart26\master.xml
+
+2026-02-03 01:01:54 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-02-03 01:01:54 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-02-03 01:01:54 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-02-03 01:01:54 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2026-02-03 01:01:55 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2026-02-03 01:01:55 INFO  TC_002_LoginTest:46 - **** Finished TC_002_LoginTest  ****
+2026-02-03 01:02:26 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-02-03 01:02:26 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-02-03 01:02:26 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-02-03 01:02:26 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2026-02-03 01:02:26 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2026-02-03 01:02:27 INFO  TC_002_LoginTest:46 - **** Finished TC_002_LoginTest  ****
+2026-02-03 01:35:29 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-02-03 01:35:29 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-02-03 01:35:29 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-02-03 01:35:29 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2026-02-03 01:35:30 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2026-02-03 01:35:31 INFO  TC_002_LoginTest:46 - **** Finished TC_002_LoginTest  ****
+2026-02-03 01:36:06 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-02-03 01:36:07 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-02-03 01:36:07 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-02-03 01:36:07 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2026-02-03 01:36:07 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2026-02-03 01:36:08 INFO  TC_002_LoginTest:46 - **** Finished TC_002_LoginTest  ****
